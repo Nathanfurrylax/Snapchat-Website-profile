@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="Ma vitrine Snapchat : stories, communauté et statistiques.">
+  <title>Snap Profile — Mon univers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grid"></div>
+  <header class="nav">
+    <a class="brand" href="#"><span>✦</span> SNAP<span class="dot">.</span></a>
+    <div class="nav-status"><i></i><span id="sync-label">STATISTIQUES EN ATTENTE</span></div>
+    <a class="nav-link" href="#stats">Explorer <b>↘</b></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> BIENVENUE DANS MON UNIVERS</p>
+        <h1>La vie en<br><em>mode story.</em></h1>
+        <p class="lead">Mon quotidien, mes délires et les moments à partager. Retrouve ici ma vitrine Snapchat et l'évolution de ma communauté.</p>
+        <div class="actions">
+          <a class="btn primary" id="snap-link" href="#" target="_blank" rel="noopener">M’ajouter sur Snap <b>↗</b></a>
+          <a class="btn secondary" href="#stats">Voir les statistiques <b>↓</b></a>
+        </div>
+        <p class="micro">Une page, un univers, plein de souvenirs. <span>✦</span></p>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="card-head"><span>SNAPCHAT PROFILE</span><span class="star">✧</span></div>
+          <div class="avatar"><span id="avatar-letter">S</span></div>
+          <h2 id="profile-name">Mon pseudo</h2>
+          <p class="handle" id="profile-handle">@monpseudo</p>
+          <p class="bio" id="profile-bio">Des stories, des souvenirs et de bonnes vibes ✨</p>
+          <div class="rule"></div>
+          <div class="quick-stats">
+            <div><strong data-stat="subscriberCount">—</strong><small>Abonnés</small></div>
+            <div><strong data-stat="storiesCount">—</strong><small>Stories</small></div>
+            <div><strong data-stat="averageViews">—</strong><small>Vues moy.</small></div>
+          </div>
+          <div class="snap-footer"><span>👻</span> RETROUVE-MOI SUR SNAP <b>↗</b></div>
+        </div>
+        <div class="float-tag tag-top">✦ <span>Mon espace</span></div>
+        <div class="float-tag tag-bottom">💛 <span>Merci pour le soutien</span></div>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <div class="section-title reveal"><div><p class="eyebrow">LES CHIFFRES</p><h2>La communauté <em>en direct.</em></h2></div><p>Les données s’affichent uniquement lorsqu’une source officielle est connectée.</p></div>
+      <div class="stat-grid">
+        <article class="stat-card reveal"><div class="icon yellow">♙</div><small>ABONNÉS</small><strong data-stat="subscriberCount">—</strong><span>La communauté grandit avec vous</span></article>
+        <article class="stat-card reveal"><div class="icon violet">▤</div><small>STORIES PUBLIÉES</small><strong data-stat="storiesCount">—</strong><span>Des moments partagés</span></article>
+        <article class="stat-card reveal"><div class="icon blue">◉</div><small>VUES MOYENNES</small><strong data-stat="averageViews">—</strong><span>Selon les métriques accessibles</span></article>
+        <article class="stat-card reveal"><div class="icon pink">↻</div><small>DERNIÈRE SYNCHRO</small><strong class="sync-time" id="last-sync">—</strong><span id="data-status">En attente d’une connexion officielle</span></article>
+      </div>
+      <div class="history-panel reveal">
+        <div><p class="eyebrow">ÉVOLUTION</p><h3>Progression des abonnés</h3></div>
+        <div class="chart-wrap"><canvas id="history-chart" aria-label="Historique du nombre d'abonnés"></canvas><p id="history-empty">L’historique apparaîtra après les premières synchronisations valides.</p></div>
+      </div>
+    </section>
+
+    <section class="cta reveal"><div class="cta-icon">✧</div><div><p class="eyebrow">ON SE RETROUVE LÀ-BAS ?</p><h2>La suite s’écrit <em>en story.</em></h2><p>Un abonnement, un petit coucou, et tu fais partie de l’aventure.</p></div><a class="btn primary" id="snap-link-bottom" href="#" target="_blank" rel="noopener">Mon Snapchat ↗</a></section>
+  </main>
+  <footer><span>FAIT AVEC ✦</span><span id="footer-name">MON PSEUDO</span><span>© <span id="year"></span> — SNAP PROFILE</span></footer>
+</body>
+</html>
